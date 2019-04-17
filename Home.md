@@ -1,1 +1,6 @@
-Welcome to the HelpTech-E-Service wiki!
+# Wiki HelpTech e-Service!
+
+Este é um serviço online para reunir Prestadores de Serviços e Clientes. O sistema em si é o empreiteiro permitindo a comunicação direta entre essas pessoas. 
+
+As especificações do projeto e diagramas se encontram no seguinte link:
+**[HelpTech e-Service](https://github.com/GiovannaPiccolo/HelpTech-E-Service)**
