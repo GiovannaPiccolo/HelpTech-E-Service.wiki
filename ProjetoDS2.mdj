@@ -1,7 +1,7 @@
 {
 	"_type": "Project",
 	"_id": "AAAAAAFF+h6SjaM2Hec=",
-	"name": "Untitled",
+	"name": "HelpTech e-Service",
 	"ownedElements": [
 		{
 			"_type": "UMLModel",
@@ -9,7 +9,7 @@
 			"_parent": {
 				"$ref": "AAAAAAFF+h6SjaM2Hec="
 			},
-			"name": "Model",
+			"name": "Diagrama de Classes de Dominio",
 			"ownedElements": [
 				{
 					"_type": "UMLClassDiagram",
@@ -17,7 +17,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFF+qBWK6M3Z8Y="
 					},
-					"name": "Main",
+					"name": "DiagramaClassesDeDominio",
 					"defaultDiagram": true,
 					"ownedViews": [
 						{
@@ -75,9 +75,9 @@
 											"font": "Arial;13;0",
 											"left": 160,
 											"top": 326,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -270,9 +270,9 @@
 											"font": "Arial;13;0",
 											"left": 80,
 											"top": -288,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -465,9 +465,9 @@
 											"font": "Arial;13;0",
 											"left": 80,
 											"top": -256,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -754,9 +754,9 @@
 											"font": "Arial;13;0",
 											"left": 816,
 											"top": 272,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -983,9 +983,9 @@
 											"font": "Arial;13;0",
 											"left": -464,
 											"top": -48,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -1229,9 +1229,9 @@
 											"font": "Arial;13;0",
 											"left": 658,
 											"top": 448,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -1475,9 +1475,9 @@
 											"font": "Arial;13;0",
 											"left": -488,
 											"top": 128,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -1670,9 +1670,9 @@
 											"font": "Arial;13;0",
 											"left": -1504,
 											"top": 48,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -2766,9 +2766,9 @@
 											"font": "Arial;13;0",
 											"left": 896,
 											"top": 208,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -2995,9 +2995,9 @@
 											"font": "Arial;13;0",
 											"left": -256,
 											"top": 144,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -4603,9 +4603,9 @@
 											"font": "Arial;13;0",
 											"left": 80,
 											"top": 416,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -4926,9 +4926,9 @@
 											"font": "Arial;13;0",
 											"left": -224,
 											"top": -320,
-											"width": 73.67724609375,
+											"width": 231.91162109375,
 											"height": 13,
-											"text": "(from Model)"
+											"text": "(from Diagrama de Classes de Dominio)"
 										},
 										{
 											"_type": "LabelView",
@@ -6474,7 +6474,7 @@
 			"_parent": {
 				"$ref": "AAAAAAFF+h6SjaM2Hec="
 			},
-			"name": "Model1",
+			"name": "Diagrama de Casos de Uso",
 			"ownedElements": [
 				{
 					"_type": "UMLUseCaseDiagram",
@@ -6482,7 +6482,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFqHkuXELmxIJc="
 					},
-					"name": "UseCaseDiagram1",
+					"name": "DiagramaCasoDeUso",
 					"ownedViews": [
 						{
 							"_type": "UMLActorView",
