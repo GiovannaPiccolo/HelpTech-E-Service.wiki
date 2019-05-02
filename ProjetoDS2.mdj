@@ -11735,10 +11735,12 @@
 															"_parent": {
 																"$ref": "AAAAAAFqdapgc0AuYiY="
 															},
-															"visible": false,
 															"font": "Arial;13;0",
-															"left": -160,
-															"height": 13
+															"left": 269,
+															"top": 45,
+															"width": 150.16259765625,
+															"height": 13,
+															"text": "«boundry»"
 														},
 														{
 															"_type": "LabelView",
@@ -11748,10 +11750,10 @@
 															},
 															"font": "Arial;13;1",
 															"left": 269,
-															"top": 47,
+															"top": 60,
 															"width": 150.16259765625,
 															"height": 13,
-															"text": "<<boundry>> Interface"
+															"text": "Interface"
 														},
 														{
 															"_type": "LabelView",
@@ -12160,107 +12162,6 @@
 											"activation": {
 												"$ref": "AAAAAAFqdbQgnECKHWQ="
 											}
-										},
-										{
-											"_type": "UMLCombinedFragmentView",
-											"_id": "AAAAAAFqde5+ucVwovo=",
-											"_parent": {
-												"$ref": "AAAAAAFqdafOfj7VoyM="
-											},
-											"model": {
-												"$ref": "AAAAAAFqde5+uMVutT8="
-											},
-											"subViews": [
-												{
-													"_type": "LabelView",
-													"_id": "AAAAAAFqde5+ucVxU70=",
-													"_parent": {
-														"$ref": "AAAAAAFqde5+ucVwovo="
-													},
-													"font": "Arial;13;0",
-													"left": 143.9599609375,
-													"top": 125,
-													"width": 32.80810546875,
-													"height": 13,
-													"text": "Login"
-												},
-												{
-													"_type": "LabelView",
-													"_id": "AAAAAAFqde5+ucVyYaE=",
-													"_parent": {
-														"$ref": "AAAAAAFqde5+ucVwovo="
-													},
-													"font": "Arial;13;1",
-													"left": 117,
-													"top": 125,
-													"width": 21.9599609375,
-													"height": 13,
-													"text": "seq"
-												},
-												{
-													"_type": "UMLInteractionOperandCompartmentView",
-													"_id": "AAAAAAFqde5+ucVziZY=",
-													"_parent": {
-														"$ref": "AAAAAAFqde5+ucVwovo="
-													},
-													"model": {
-														"$ref": "AAAAAAFqde5+uMVutT8="
-													},
-													"subViews": [
-														{
-															"_type": "UMLInteractionOperandView",
-															"_id": "AAAAAAFqde5+4sV/oE8=",
-															"_parent": {
-																"$ref": "AAAAAAFqde5+ucVziZY="
-															},
-															"model": {
-																"$ref": "AAAAAAFqde5+uMVv4Pk="
-															},
-															"subViews": [
-																{
-																	"_type": "LabelView",
-																	"_id": "AAAAAAFqde5+4sWAZi8=",
-																	"_parent": {
-																		"$ref": "AAAAAAFqde5+4sV/oE8="
-																	},
-																	"visible": false,
-																	"font": "Arial;13;0",
-																	"left": 132,
-																	"top": 158,
-																	"height": 13
-																}
-															],
-															"font": "Arial;13;0",
-															"left": 112,
-															"top": 143,
-															"width": 272,
-															"height": 43,
-															"guardLabel": {
-																"$ref": "AAAAAAFqde5+4sWAZi8="
-															}
-														}
-													],
-													"font": "Arial;13;0",
-													"left": 112,
-													"top": 143,
-													"width": 272,
-													"height": 43
-												}
-											],
-											"font": "Arial;13;0",
-											"left": 112,
-											"top": 120,
-											"width": 272,
-											"height": 216,
-											"nameLabel": {
-												"$ref": "AAAAAAFqde5+ucVxU70="
-											},
-											"frameTypeLabel": {
-												"$ref": "AAAAAAFqde5+ucVyYaE="
-											},
-											"operandCompartment": {
-												"$ref": "AAAAAAFqde5+ucVziZY="
-											}
 										}
 									]
 								}
@@ -12315,7 +12216,8 @@
 									"_parent": {
 										"$ref": "AAAAAAFqdafOfT7UJ3s="
 									},
-									"name": "<<boundry>> Interface",
+									"name": "Interface",
+									"stereotype": "boundry",
 									"represent": {
 										"$ref": "AAAAAAFqdapgc0ArIps="
 									},
@@ -12332,27 +12234,6 @@
 										"$ref": "AAAAAAFqdbXelECem1g="
 									},
 									"isMultiInstance": false
-								}
-							],
-							"fragments": [
-								{
-									"_type": "UMLCombinedFragment",
-									"_id": "AAAAAAFqde5+uMVutT8=",
-									"_parent": {
-										"$ref": "AAAAAAFqdafOfT7UJ3s="
-									},
-									"name": "Login",
-									"interactionOperator": "seq",
-									"operands": [
-										{
-											"_type": "UMLInteractionOperand",
-											"_id": "AAAAAAFqde5+uMVv4Pk=",
-											"_parent": {
-												"$ref": "AAAAAAFqde5+uMVutT8="
-											},
-											"name": "Operand1"
-										}
-									]
 								}
 							]
 						}
