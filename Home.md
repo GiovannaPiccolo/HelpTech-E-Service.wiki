@@ -7,7 +7,13 @@ Diagrama de Caso de Uso:
 ![Diagrama de Caso de Uso](1.png)
 
 Diagrama de Classe de Domínio:
-![Diagrama de Classe de Domínio](2.png)
+![Diagrama de Classe de Domínio](2.png) 
+
+Especificações do Projeto:
+[EspecificacaoProjeto.docx](EspecificacaoProjeto.docx)  
+
+Diagramas:
+[ProjetoDS2.mdj](ProjetoDS2.mdj)  
 
 
 As especificações do projeto e diagramas se encontram no seguinte link:
