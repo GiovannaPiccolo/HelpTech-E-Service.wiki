@@ -10,8 +10,8 @@ Diagrama de Classe de Domínio:
 ![Diagrama de Classe de Domínio](2.png) 
 
 Especificações do Projeto:  
-[EspecificacaoProjeto.docx](EspecificacaoProjeto.docx)  
+[Especificacao Projeto](EspecificacaoProjeto.docx)  
 
 Diagramas:  
-[ProjetoDS2.mdj](ProjetoDS2.mdj)  
+[ProjetoDS2](ProjetoDS2.mdj)  
 
