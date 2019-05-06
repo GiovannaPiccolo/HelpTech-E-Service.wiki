@@ -13,5 +13,5 @@ Especificações do Projeto:
 [Especificacao Projeto](EspecificacaoProjeto.docx)  
 
 Diagramas:  
-[ProjetoDS2](ProjetoDS2.mdj)  
+[Projeto DS2](ProjetoDS2.mdj)  
 
