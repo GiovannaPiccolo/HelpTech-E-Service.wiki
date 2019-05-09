@@ -3,3 +3,4 @@
 ![Caso de Uso](4.png)
 ![Fluxo Principal](5.png)
 ![Fluxo Alternativo](6.png)
+(feito por João Henrique Andrade)
