@@ -5,12 +5,12 @@ Este é um serviço online para reunir Prestadores de Serviços e Clientes. O si
 
 Diagrama de Caso de Uso:
 ![Diagrama de Caso de Uso](1.png)
-
+(feito por Giovanna Mandri)    
 Diagrama de Classe de Domínio:
 ![Diagrama de Classe de Domínio](2.png) 
-
+(feito por João Henrique Andrade)    
 Especificações do Projeto:  
-[Especificacao Projeto](EspecificacaoProjeto.docx)  
+[Especificação Projeto](EspecificacaoProjeto.docx)  
 
 Diagramas:  
 [Projeto DS2](ProjetoDS2.mdj)  
