@@ -11717,24 +11717,6 @@
 									"name": "Diagrama de Sequencia Afiliar Cliente",
 									"ownedViews": [
 										{
-											"_type": "UMLActivationView",
-											"_id": "AAAAAAFqqV8u3XjQYDU=",
-											"font": "Arial;13;0",
-											"left": 637,
-											"top": 140,
-											"width": 14,
-											"height": 293
-										},
-										{
-											"_type": "UMLActivationView",
-											"_id": "AAAAAAFqqV2hX3i2KFE=",
-											"font": "Arial;13;0",
-											"left": 341,
-											"top": 136,
-											"width": 14,
-											"height": 297
-										},
-										{
 											"_type": "UMLFrameView",
 											"_id": "AAAAAAFqqHncyXe0jg8=",
 											"_parent": {
@@ -12694,27 +12676,6 @@
 											"activation": {
 												"$ref": "AAAAAAFqqWKDC3kDwh0="
 											}
-										},
-										{
-											"_type": "UMLInteractionOperandView",
-											"_id": "AAAAAAFqqWbDznlT+xE=",
-											"subViews": [
-												{
-													"_type": "LabelView",
-													"_id": "AAAAAAFqqWbDz3lUyc8=",
-													"font": "Arial;13;0",
-													"left": 236,
-													"top": 246,
-													"width": 179.78466796875,
-													"height": 13,
-													"text": "[validacao  dos dados == \"OK\"]"
-												}
-											],
-											"font": "Arial;13;0",
-											"left": 216,
-											"top": 231,
-											"width": 465,
-											"height": 90
 										},
 										{
 											"_type": "UMLCombinedFragmentView",
@@ -24159,118 +24120,6 @@
 											}
 										},
 										{
-											"_type": "UMLSeqMessageView",
-											"_id": "AAAAAAFqo9cTENC7Pfw=",
-											"_parent": {
-												"$ref": "AAAAAAFqn79MT8ydeXw="
-											},
-											"model": {
-												"$ref": "AAAAAAFqo9cTENC65hQ="
-											},
-											"subViews": [
-												{
-													"_type": "EdgeLabelView",
-													"_id": "AAAAAAFqo9cTENC8j7Q=",
-													"_parent": {
-														"$ref": "AAAAAAFqo9cTENC7Pfw="
-													},
-													"model": {
-														"$ref": "AAAAAAFqo9cTENC65hQ="
-													},
-													"font": "Arial;13;0",
-													"left": 74,
-													"top": 897,
-													"width": 254.388671875,
-													"height": 13,
-													"alpha": 1.5707963267948966,
-													"distance": 10,
-													"hostEdge": {
-														"$ref": "AAAAAAFqo9cTENC7Pfw="
-													},
-													"edgePosition": 1,
-													"text": "30 : aciona o prestador quando ouver seriço"
-												},
-												{
-													"_type": "EdgeLabelView",
-													"_id": "AAAAAAFqo9cTEdC9Uyw=",
-													"_parent": {
-														"$ref": "AAAAAAFqo9cTENC7Pfw="
-													},
-													"model": {
-														"$ref": "AAAAAAFqo9cTENC65hQ="
-													},
-													"visible": false,
-													"font": "Arial;13;0",
-													"left": 201,
-													"top": 912,
-													"height": 13,
-													"alpha": 1.5707963267948966,
-													"distance": 25,
-													"hostEdge": {
-														"$ref": "AAAAAAFqo9cTENC7Pfw="
-													},
-													"edgePosition": 1
-												},
-												{
-													"_type": "EdgeLabelView",
-													"_id": "AAAAAAFqo9cTEdC+UiA=",
-													"_parent": {
-														"$ref": "AAAAAAFqo9cTENC7Pfw="
-													},
-													"model": {
-														"$ref": "AAAAAAFqo9cTENC65hQ="
-													},
-													"visible": false,
-													"font": "Arial;13;0",
-													"left": 202,
-													"top": 877,
-													"height": 13,
-													"alpha": -1.5707963267948966,
-													"distance": 10,
-													"hostEdge": {
-														"$ref": "AAAAAAFqo9cTENC7Pfw="
-													},
-													"edgePosition": 1
-												},
-												{
-													"_type": "UMLActivationView",
-													"_id": "AAAAAAFqo9cTEdC/t7E=",
-													"_parent": {
-														"$ref": "AAAAAAFqo9cTENC7Pfw="
-													},
-													"model": {
-														"$ref": "AAAAAAFqo9cTENC65hQ="
-													},
-													"visible": false,
-													"font": "Arial;13;0",
-													"left": 105,
-													"top": 893,
-													"width": 14,
-													"height": 25
-												}
-											],
-											"font": "Arial;13;0",
-											"head": {
-												"$ref": "AAAAAAFqn791Qc0IDU4="
-											},
-											"tail": {
-												"$ref": "AAAAAAFqn7+zUM0n/T4="
-											},
-											"points": "300:893;105:893",
-											"nameLabel": {
-												"$ref": "AAAAAAFqo9cTENC8j7Q="
-											},
-											"stereotypeLabel": {
-												"$ref": "AAAAAAFqo9cTEdC9Uyw="
-											},
-											"propertyLabel": {
-												"$ref": "AAAAAAFqo9cTEdC+UiA="
-											},
-											"activation": {
-												"$ref": "AAAAAAFqo9cTEdC/t7E="
-											}
-										},
-										{
 											"_type": "UMLCombinedFragmentView",
 											"_id": "AAAAAAFqo9gwRdDTL6k=",
 											"_parent": {
@@ -24898,21 +24747,6 @@
 										"$ref": "AAAAAAFqn79MTsycpM4="
 									},
 									"name": "ontrato validado",
-									"source": {
-										"$ref": "AAAAAAFqn7+zT80gQls="
-									},
-									"target": {
-										"$ref": "AAAAAAFqn791QM0BBSw="
-									},
-									"messageSort": "reply"
-								},
-								{
-									"_type": "UMLMessage",
-									"_id": "AAAAAAFqo9cTENC65hQ=",
-									"_parent": {
-										"$ref": "AAAAAAFqn79MTsycpM4="
-									},
-									"name": "aciona o prestador quando ouver seriço",
 									"source": {
 										"$ref": "AAAAAAFqn7+zT80gQls="
 									},
