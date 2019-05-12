@@ -6205,7 +6205,8 @@
 							"_parent": {
 								"$ref": "AAAAAAFqHbbf3xqgCBY="
 							},
-							"name": "status"
+							"name": "status",
+							"type": ""
 						}
 					]
 				},
@@ -6232,7 +6233,8 @@
 							"_parent": {
 								"$ref": "AAAAAAFqHbhuOh0kdks="
 							},
-							"name": "status"
+							"name": "status",
+							"type": ""
 						}
 					]
 				},
@@ -31554,7 +31556,8 @@
 							"_parent": {
 								"$ref": "AAAAAAFqqkr95E5OAxQ="
 							},
-							"name": "status"
+							"name": "status",
+							"type": ""
 						}
 					],
 					"operations": [
@@ -31591,7 +31594,8 @@
 							"_parent": {
 								"$ref": "AAAAAAFqqkr95E5Td7g="
 							},
-							"name": "status"
+							"name": "status",
+							"type": ""
 						}
 					]
 				},
