@@ -13,7 +13,7 @@ Diagrama de Classe de Domínio:
 (feito por João Henrique Andrade)   
 
 Diagrama de Classe de Projeto:
-![Diagrama de Classe de Domínio](2.png) 
+![Diagrama de Classe de Domínio](18.png) 
 (feito por Rafael Ferrari Facco)   
   
 Especificações do Projeto:  
