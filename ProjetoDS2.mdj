@@ -47175,30 +47175,11 @@
 									"model": {
 										"$ref": "AAAAAAFq0T6PyPjxJfw="
 									},
-									"subViews": [
-										{
-											"_type": "UMLAttributeView",
-											"_id": "AAAAAAFq0T6PyPi90xA=",
-											"_parent": {
-												"$ref": "AAAAAAFq0T6PyPi8ys4="
-											},
-											"model": {
-												"$ref": "AAAAAAFq0T6Pyfj1ysU="
-											},
-											"font": "Arial;13;0",
-											"left": 509,
-											"top": 310,
-											"width": 213.484375,
-											"height": 13,
-											"text": "+assinatura",
-											"horizontalAlignment": 0
-										}
-									],
 									"font": "Arial;13;0",
 									"left": 504,
 									"top": 305,
 									"width": 223.484375,
-									"height": 23
+									"height": 10
 								},
 								{
 									"_type": "UMLOperationCompartmentView",
@@ -47221,7 +47202,7 @@
 											},
 											"font": "Arial;13;0",
 											"left": 509,
-											"top": 333,
+											"top": 320,
 											"width": 213.484375,
 											"height": 13,
 											"text": "+recusarTermosDeAceite()",
@@ -47238,7 +47219,7 @@
 											},
 											"font": "Arial;13;0",
 											"left": 509,
-											"top": 348,
+											"top": 335,
 											"width": 213.484375,
 											"height": 13,
 											"text": "+aceitarTermosDeAceite()",
@@ -47247,7 +47228,7 @@
 									],
 									"font": "Arial;13;0",
 									"left": 504,
-									"top": 328,
+									"top": 315,
 									"width": 223.484375,
 									"height": 38
 								},
@@ -48098,17 +48079,6 @@
 								},
 								"multiplicity": "1"
 							}
-						}
-					],
-					"attributes": [
-						{
-							"_type": "UMLAttribute",
-							"_id": "AAAAAAFq0T6Pyfj1ysU=",
-							"_parent": {
-								"$ref": "AAAAAAFq0T6PyPjxJfw="
-							},
-							"name": "assinatura",
-							"type": ""
 						}
 					],
 					"operations": [
