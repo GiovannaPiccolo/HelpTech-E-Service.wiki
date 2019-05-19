@@ -22161,7 +22161,8 @@
 															"left": 965,
 															"top": 47,
 															"width": 114.01904296875,
-															"height": 13
+															"height": 13,
+															"text": ": Cliente"
 														},
 														{
 															"_type": "LabelView",
@@ -24226,6 +24227,7 @@
 									"_parent": {
 										"$ref": "AAAAAAFq0SfJLZyBvWs="
 									},
+									"name": ": Cliente",
 									"represent": {
 										"$ref": "AAAAAAFq0SfJMZ2clfw="
 									},
