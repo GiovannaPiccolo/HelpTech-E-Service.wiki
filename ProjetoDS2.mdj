@@ -42607,7 +42607,7 @@
 											"top": 287,
 											"width": 213.484375,
 											"height": 13,
-											"text": "Termos de Aceite"
+											"text": "Termo Aceite"
 										},
 										{
 											"_type": "LabelView",
@@ -43537,7 +43537,7 @@
 					"_parent": {
 						"$ref": "AAAAAAFq0T6PwPb8OTs="
 					},
-					"name": "Termos de Aceite",
+					"name": "Termo Aceite",
 					"ownedElements": [
 						{
 							"_type": "UMLAssociation",
