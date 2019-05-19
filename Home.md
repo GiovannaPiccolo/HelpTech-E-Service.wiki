@@ -11,10 +11,7 @@ Diagrama de Caso de Uso:
 Diagrama de Classe de Domínio:
 ![Diagrama de Classe de Domínio](2.png) 
 (feito por João Henrique Andrade)   
-
-Diagrama de Classe de Projeto:
-![Diagrama de Classe de Domínio](18.png) 
-(feito por Rafael Ferrari Facco)   
+  
   
 Especificações do Projeto:  
 [Especificação Projeto](EspecificacaoProjeto.docx)  
