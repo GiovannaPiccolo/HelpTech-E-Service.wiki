@@ -20085,7 +20085,7 @@
 													},
 													"font": "Arial;13;0",
 													"left": 435,
-													"top": 287,
+													"top": 254,
 													"width": 204.50244140625,
 													"height": 13,
 													"alpha": 2.1763415103996793,
@@ -20108,7 +20108,7 @@
 													"visible": false,
 													"font": "Arial;13;0",
 													"left": 527,
-													"top": 300,
+													"top": 267,
 													"height": 13,
 													"alpha": 1.5707963267948966,
 													"distance": 25,
@@ -20129,7 +20129,7 @@
 													"visible": false,
 													"font": "Arial;13;0",
 													"left": 528,
-													"top": 265,
+													"top": 232,
 													"height": 13,
 													"alpha": -1.5707963267948966,
 													"distance": 10,
@@ -20150,7 +20150,7 @@
 													"visible": false,
 													"font": "Arial;13;0",
 													"left": 341,
-													"top": 281,
+													"top": 248,
 													"width": 14,
 													"height": 25
 												}
@@ -20162,7 +20162,7 @@
 											"tail": {
 												"$ref": "AAAAAAFq0SfJLZyc2qo="
 											},
-											"points": "703:281;354:281",
+											"points": "703:248;354:248",
 											"nameLabel": {
 												"$ref": "AAAAAAFq0SfJLpy63uQ="
 											},
